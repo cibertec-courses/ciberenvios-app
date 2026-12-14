@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/lbl_bienvenida"
+            style="@style/Texto.Titulo"
+            android:layout_marginTop="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal"
+            android:background="@drawable/fondo_gris"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="6dp">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_search" />
+
+            <EditText
+                android:id="@+id/inp_codigo"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@null"
+                android:hint="@string/pista_rastreo"
+                android:importantForAutofill="no"
+                android:inputType="textCapCharacters|textNoSuggestions"
+                android:maxLines="1"
+                android:paddingHorizontal="12dp"
+                android:textColor="@color/texto"
+                android:textColorHint="#757575"
+                android:textSize="16sp" />
+
+            <ImageButton
+                android:id="@+id/btn_rastrear"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/fondo_oscuro"
+                android:contentDescription="@string/rastrear"
+                android:src="@drawable/ic_arrow_right"
+                app:tint="@color/blanco" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/err_rastreo"
+            style="@style/Texto.Error" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal"
+            android:baselineAligned="false">
+
+            <LinearLayout
+                android:id="@+id/btn_enviar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/fondo_oscuro"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_package"
+                    app:tint="@color/blanco" />
+
+                <TextView
+                    style="@style/Texto.Fuerte"
+                    android:layout_marginTop="20dp"
+                    android:text="@string/enviar_paquete"
+                    android:textColor="@color/blanco" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btn_cotizar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp"
+                android:background="@drawable/fondo_gris"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_calculator"
+                    app:tint="@color/texto" />
+
+                <TextView
+                    style="@style/Texto.Fuerte"
+                    android:layout_marginTop="20dp"
+                    android:text="@string/cotizar"
+                    android:textColor="@color/texto" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/bloque_en_curso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                style="@style/Texto.Subtitulo"
+                android:layout_marginBottom="12dp"
+                android:text="@string/en_curso" />
+
+            <LinearLayout
+                android:id="@+id/tarjeta_activo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/fondo_borde"
+                android:padding="18dp">
+
+                <TextView
+                    android:id="@+id/lbl_activo_destino"
+                    style="@style/Texto"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/lbl_activo_detalle"
+                    style="@style/Texto.Suave"
+                    android:layout_marginTop="2dp" />
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/barra_activo"
+                    style="@style/Avance"
+                    android:layout_marginVertical="16dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/lbl_activo_estado"
+                        style="@style/Texto.Fuerte"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/lbl_activo_llegada"
+                        style="@style/Texto.Suave"
+                        android:layout_width="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/bloque_recientes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    style="@style/Texto.Subtitulo"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/recientes" />
+
+                <TextView
+                    android:id="@+id/btn_ver_todos"
+                    style="@style/Texto.Suave"
+                    android:layout_width="wrap_content"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:paddingVertical="12dp"
+                    android:text="@string/ver_todos" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/lst_recientes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/lbl_sin_envios"
+            style="@style/Texto.Suave"
+            android:layout_marginTop="40dp"
+            android:gravity="center"
+            android:text="@string/sin_envios"
+            android:textSize="16sp"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.CiberEnvios" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/texto</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+        <item name="colorSurface">@color/blanco</item>
+        <item name="colorOnSurface">@color/texto</item>
+        <item name="colorSurfaceContainerHigh">@color/blanco</item>
+        <item name="colorSurfaceContainerHighest">@color/gris</item>
+        <item name="colorOnSurfaceVariant">@color/texto_suave</item>
+        <item name="colorOutline">@color/texto_suave</item>
+        <item name="colorControlActivated">@color/texto</item>
+        <item name="fontFamily">@font/figtree</item>
+        <item name="android:fontFamily">@font/figtree</item>
+        <item name="android:colorBackground">@color/blanco</item>
+        <item name="android:statusBarColor">@color/blanco</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/blanco</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+        <item name="textAppearanceHeadlineSmall">@style/TituloDialogo</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/EsquinaDialogo</item>
+    </style>
+
+    <style name="EsquinaDialogo" parent="">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="TituloDialogo" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/figtree_bold</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <!-- Textos -->
+    <style name="Texto">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="Texto.Titulo">
+        <item name="android:textSize">30sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="Texto.Subtitulo">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Texto.Fuerte">
+        <item name="fontFamily">@font/figtree_semibold</item>
+    </style>
+
+    <style name="Texto.Suave">
+        <item name="android:textColor">@color/texto_suave</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="Texto.Etiqueta">
+        <item name="android:layout_marginTop">18dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="fontFamily">@font/figtree_semibold</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="Texto.Error">
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:textColor">@color/rojo</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:visibility">gone</item>
+    </style>
+
+    <style name="Fila">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:paddingVertical">8dp</item>
+    </style>
+
+    <style name="FilaNombre" parent="Texto">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:textColor">@color/texto_suave</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="FilaValor" parent="Texto">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_marginStart">16dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">end</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <!-- Controles -->
+    <style name="Campo">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">54dp</item>
+        <item name="android:background">@drawable/fondo_campo</item>
+        <item name="android:paddingHorizontal">16dp</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textColorHint">#757575</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <style name="Boton" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="fontFamily">@font/figtree_semibold</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+    <style name="Boton.Gris">
+        <item name="backgroundTint">@color/gris</item>
+        <item name="android:textColor">@color/texto</item>
+    </style>
+
+    <style name="Boton.Texto" parent="Widget.Material3.Button.TextButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="fontFamily">@font/figtree_semibold</item>
+        <item name="android:textColor">@color/texto_suave</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="TextoFiltro" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/figtree_semibold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextoNavegacion" parent="TextoFiltro">
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="Filtro" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textAppearance">@style/TextoFiltro</item>
+        <item name="android:textColor">@color/chip_texto</item>
+        <item name="chipBackgroundColor">@color/chip_fondo</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipMinHeight">36dp</item>
+        <item name="chipStartPadding">8dp</item>
+        <item name="chipEndPadding">8dp</item>
+    </style>
+
+    <style name="Avance" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="indicatorColor">@color/naranja</item>
+        <item name="trackColor">@color/linea</item>
+        <item name="trackThickness">4dp</item>
+        <item name="trackCornerRadius">2dp</item>
+        <item name="trackStopIndicatorSize">0dp</item>
+        <item name="indicatorTrackGapSize">0dp</item>
+    </style>
+
+    <style name="Linea">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/linea</item>
+    </style>
+
+</resources>

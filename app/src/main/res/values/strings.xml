@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_nombre">CiberEnvíos</string>
+
+    <string name="aceptar">Aceptar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="continuar">Continuar</string>
+    <string name="volver">Volver</string>
+
+    <!-- Login -->
+    <string name="titulo_login">Ingresa a tu cuenta</string>
+    <string name="usuario">Usuario</string>
+    <string name="clave">Contraseña</string>
+    <string name="ingresar">Ingresar</string>
+    <string name="reiniciar_datos">Reiniciar datos de prueba</string>
+    <string name="datos_reiniciados">Datos reiniciados</string>
+    <string name="error_usuario">El usuario es obligatorio</string>
+    <string name="error_clave">La contraseña es obligatoria</string>
+    <string name="error_credenciales">Credenciales inválidas</string>
+
+    <!-- Barra inferior -->
+    <string name="inicio">Inicio</string>
+    <string name="envios">Envíos</string>
+    <string name="agencias">Agencias</string>
+    <string name="perfil">Perfil</string>
+
+    <!-- Inicio -->
+    <string name="saludo">Hola, %1$s</string>
+    <string name="pista_rastreo">Código de envío</string>
+    <string name="rastrear">Rastrear</string>
+    <string name="enviar_paquete">Enviar paquete</string>
+    <string name="cotizar">Cotizar</string>
+    <string name="en_curso">En curso</string>
+    <string name="codigo_y_destinatario">%1$s, para %2$s</string>
+    <string name="llega_el">Llega el %1$s</string>
+    <string name="recientes">Recientes</string>
+    <string name="ver_todos">Ver todos</string>
+    <string name="sin_envios">Aún no tienes envíos</string>
+    <string name="error_codigo_vacio">Ingresa el código del envío</string>
+    <string name="error_no_encontrado">Envío no encontrado</string>
+
+    <!-- Envíos -->
+    <string name="buscar_envio">Código o destinatario</string>
+    <string name="todos">Todos</string>
+    <string name="registrado">Registrado</string>
+    <string name="en_camino">En camino</string>
+    <string name="entregado">Entregado</string>
+    <string name="anulado">Anulado</string>
+    <string name="sin_resultados">No hay envíos para mostrar</string>
+
+    <!-- Agencias -->
+    <string name="lima">Lima</string>
+    <string name="arequipa">Arequipa</string>
+    <string name="cusco">Cusco</string>
+    <string name="iquitos">Iquitos</string>
+    <string name="mapa_de_agencias">Mapa de agencias</string>
+
+    <!-- Perfil -->
+    <string name="correo">Correo</string>
+    <string name="celular">Celular</string>
+    <string name="notificaciones">Recibir notificaciones</string>
+    <string name="cerrar_sesion">Cerrar sesión</string>
+
+    <!-- Cotizar -->
+    <string name="titulo_cotizar">Cotizar envío</string>
+    <string name="origen">Origen</string>
+    <string name="destino">Destino</string>
+    <string name="peso">Peso en kg</string>
+    <string name="pista_peso">Máximo 30</string>
+    <string name="ruta_desde_lima">Lima a %1$s, %2$s</string>
+    <string name="llega_en_dias">Llega en %1$d días</string>
+    <string name="registrar_este_envio">Registrar este envío</string>
+    <string name="error_peso_cero">El peso debe ser mayor a cero</string>
+    <string name="error_peso_maximo">El peso máximo es 30 kg</string>
+
+    <!-- Registrar: paquete y destinatario -->
+    <string name="titulo_registrar">Registrar envío</string>
+    <string name="paso">Paso %1$d de 3</string>
+    <string name="paquete">Paquete</string>
+    <string name="servicio">Servicio</string>
+    <string name="sin_recargo">Sin recargo</string>
+    <string name="destinatario">Destinatario</string>
+    <string name="nombre_completo">Nombre completo</string>
+    <string name="dni">DNI</string>
+    <string name="pista_dni">8 dígitos</string>
+    <string name="pista_celular">9 dígitos</string>
+    <string name="entrega">Entrega</string>
+    <string name="direccion">Dirección</string>
+    <string name="pista_direccion">Calle, número y distrito</string>
+    <string name="error_destinatario">El destinatario es obligatorio</string>
+    <string name="error_dni">El DNI debe tener 8 dígitos</string>
+    <string name="error_celular">El celular debe tener 9 dígitos y empezar con 9</string>
+    <string name="error_direccion">La dirección es obligatoria</string>
+
+    <!-- Registrar: pago -->
+    <string name="pago">Pago</string>
+    <string name="tarifa">Tarifa por peso</string>
+    <string name="descuento">Descuento</string>
+    <string name="menos">- %1$s</string>
+    <string name="total">Total</string>
+    <string name="cupon">Cupón</string>
+    <string name="pista_cupon">Opcional</string>
+    <string name="aplicar">Aplicar</string>
+    <string name="cupon_aplicado">Cupón aplicado: 10% de descuento</string>
+    <string name="metodo_de_pago">Método de pago</string>
+    <string name="pagar">Pagar %1$s</string>
+    <string name="confirmar_registro">¿Registrar el envío?</string>
+    <string name="resumen_registro">Para %1$s en %2$s.\n%3$s con %4$s.</string>
+    <string name="error_cupon">Cupón no válido</string>
+    <string name="error_pago">Elige un método de pago</string>
+
+    <!-- Constancia -->
+    <string name="envio_registrado">Envío registrado</string>
+    <string name="aviso_constancia">Muestra este código en la agencia al entregar tu paquete.</string>
+    <string name="codigo_qr">Código QR del envío</string>
+    <string name="llegada">Llegada</string>
+    <string name="ver_envio">Ver envío</string>
+    <string name="ir_inicio">Ir al inicio</string>
+
+    <!-- Detalle -->
+    <string name="titulo_detalle">Detalle del envío</string>
+    <string name="codigo">Código</string>
+    <string name="ubicacion_actual">Ubicación actual</string>
+    <string name="mapa_de_la_ruta">Mapa de la ruta</string>
+    <string name="historial">Historial</string>
+    <string name="pendiente">Pendiente</string>
+    <string name="datos_del_envio">Datos del envío</string>
+    <string name="peso_corto">Peso</string>
+    <string name="anular_envio">Anular envío</string>
+    <string name="confirmar_anulacion">¿Anular el envío?</string>
+    <string name="error_no_anulable">Solo se puede anular un envío registrado</string>
+    <string name="error_ya_anulado">El envío ya está anulado</string>
+</resources>

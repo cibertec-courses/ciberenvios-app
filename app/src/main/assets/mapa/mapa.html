@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa de CiberEnvíos</title>
+<link rel="stylesheet" href="leaflet.css">
+<style>
+  html, body, #mapa { height: 100%; margin: 0; }
+  #mapa { background: #ececec; font: 12px sans-serif; }
+  .leaflet-tile-pane { filter: grayscale(1) contrast(.85) brightness(1.1); }
+  .leaflet-tooltip { border: 0; border-radius: 4px; padding: 3px 7px; box-shadow: none; color: #141414; }
+  .leaflet-tooltip::before { display: none; }
+  .actual { background: #141414; color: #fff; }
+  .leaflet-control-attribution a { color: #555; }
+</style>
+</head>
+<body>
+<div id="mapa"></div>
+<script src="leaflet.js"></script>
+<script>
+  const datos = JSON.parse(decodeURIComponent(location.hash.slice(1)));
+  const puntos = datos.puntos.map(p => [p.lat, p.lng]);
+  const esRuta = datos.tipo === 'ruta';
+
+  // la ruta no se puede arrastrar porque chocaría con el scroll de la pantalla
+  const mapa = L.map('mapa', {
+    zoomControl: false, dragging: !esRuta, touchZoom: !esRuta, doubleClickZoom: !esRuta
+  });
+  mapa.attributionControl.setPrefix(false);
+
+  // a veces carga antes de que el WebView tenga su tamaño final y sale mal encuadrado
+  const encuadrar = () => mapa.fitBounds(puntos, { padding: [44, 44], maxZoom: 14, animate: false });
+  encuadrar();
+  mapa.on('resize', encuadrar);
+
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+  }).addTo(mapa);
+
+  if (esRuta) {
+    const linea = { color: '#ff6a13', weight: 4 };
+    L.polyline(puntos.slice(datos.actual), { ...linea, color: '#8a8a8a', dashArray: '1 8' }).addTo(mapa);
+    L.polyline(puntos.slice(0, datos.actual + 1), linea).addTo(mapa);
+  }
+
+  datos.puntos.forEach((punto, i) => {
+    const destacado = !esRuta || i === datos.actual;
+    L.circleMarker([punto.lat, punto.lng], {
+      radius: destacado ? 8 : 5, weight: 3, fillOpacity: 1,
+      color: destacado ? '#fff' : '#141414', fillColor: destacado ? '#ff6a13' : '#fff'
+    }).bindTooltip(punto.nombre, {
+      permanent: true, direction: 'top', offset: [0, -8], opacity: 1,
+      className: destacado ? 'actual' : ''
+    }).addTo(mapa);
+  });
+</script>
+</body>
+</html>

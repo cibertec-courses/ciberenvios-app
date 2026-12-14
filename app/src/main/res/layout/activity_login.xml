@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="40dp"
+            android:background="@drawable/fondo_oscuro"
+            android:importantForAccessibility="no"
+            android:padding="10dp"
+            android:src="@drawable/ic_package"
+            app:tint="@color/blanco" />
+
+        <TextView
+            android:id="@+id/lbl_marca"
+            style="@style/Texto.Subtitulo"
+            android:layout_marginTop="14dp"
+            android:text="@string/app_nombre" />
+
+        <TextView
+            android:id="@+id/lbl_titulo_login"
+            style="@style/Texto.Titulo"
+            android:layout_marginTop="36dp"
+            android:text="@string/titulo_login" />
+
+        <TextView
+            style="@style/Texto.Etiqueta"
+            android:text="@string/usuario"
+            android:labelFor="@id/inp_usuario" />
+
+        <EditText
+            android:id="@+id/inp_usuario"
+            style="@style/Campo"
+            android:importantForAutofill="yes"
+            android:autofillHints="username"
+            android:inputType="text" />
+
+        <TextView
+            android:id="@+id/err_usuario"
+            style="@style/Texto.Error" />
+
+        <TextView
+            style="@style/Texto.Etiqueta"
+            android:text="@string/clave"
+            android:labelFor="@id/inp_clave" />
+
+        <EditText
+            android:id="@+id/inp_clave"
+            style="@style/Campo"
+            android:importantForAutofill="yes"
+            android:autofillHints="password"
+            android:inputType="textPassword" />
+
+        <TextView
+            android:id="@+id/err_clave"
+            style="@style/Texto.Error" />
+
+        <TextView
+            android:id="@+id/err_login"
+            style="@style/Texto.Error"
+            android:layout_marginTop="16dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_ingresar"
+            style="@style/Boton"
+            android:layout_marginTop="28dp"
+            android:text="@string/ingresar" />
+
+        <TextView
+            android:id="@+id/lbl_datos_reiniciados"
+            style="@style/Texto"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="@string/datos_reiniciados"
+            android:textColor="@color/verde"
+            android:visibility="gone" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_reiniciar_datos"
+            style="@style/Boton.Texto"
+            android:layout_marginTop="8dp"
+            android:text="@string/reiniciar_datos" />
+    </LinearLayout>
+</ScrollView>

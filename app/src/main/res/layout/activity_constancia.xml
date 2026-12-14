@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="28dp"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/fondo_circulo"
+            android:importantForAccessibility="no"
+            android:padding="12dp"
+            android:src="@drawable/ic_check"
+            app:tint="@color/verde" />
+
+        <TextView
+            android:id="@+id/lbl_envio_registrado"
+            style="@style/Texto.Titulo"
+            android:layout_marginTop="14dp"
+            android:gravity="center"
+            android:text="@string/envio_registrado"
+            android:textSize="26sp" />
+
+        <TextView
+            style="@style/Texto.Suave"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:text="@string/aviso_constancia"
+            android:textSize="15sp" />
+
+        <ImageView
+            android:id="@+id/img_qr"
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:layout_marginTop="28dp"
+            android:layout_gravity="center_horizontal"
+            android:contentDescription="@string/codigo_qr" />
+
+        <TextView
+            android:id="@+id/lbl_codigo"
+            style="@style/Texto"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <View style="@style/Linea" />
+
+        <LinearLayout
+            style="@style/Fila"
+            android:layout_marginTop="8dp">
+
+            <TextView
+                style="@style/FilaNombre"
+                android:text="@string/destinatario" />
+
+            <TextView
+                android:id="@+id/lbl_destinatario"
+                style="@style/FilaValor" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Fila">
+
+            <TextView
+                style="@style/FilaNombre"
+                android:text="@string/destino" />
+
+            <TextView
+                android:id="@+id/lbl_destino"
+                style="@style/FilaValor" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Fila">
+
+            <TextView
+                style="@style/FilaNombre"
+                android:text="@string/llegada" />
+
+            <TextView
+                android:id="@+id/lbl_llegada"
+                style="@style/FilaValor" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Fila">
+
+            <TextView
+                style="@style/FilaNombre"
+                android:text="@string/total" />
+
+            <TextView
+                android:id="@+id/lbl_monto"
+                style="@style/FilaValor" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_ver_envio"
+            style="@style/Boton"
+            android:layout_marginTop="20dp"
+            android:text="@string/ver_envio" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_ir_inicio"
+            style="@style/Boton.Gris"
+            android:layout_marginTop="10dp"
+            android:text="@string/ir_inicio" />
+    </LinearLayout>
+</ScrollView>

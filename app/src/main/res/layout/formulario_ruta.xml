@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/Texto.Etiqueta"
+        android:text="@string/origen" />
+
+    <TextView
+        android:id="@+id/lbl_origen"
+        style="@style/Texto"
+        android:text="@string/lima" />
+
+    <TextView
+        style="@style/Texto.Etiqueta"
+        android:text="@string/destino" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:background="@drawable/fondo_gris">
+
+        <Spinner
+            android:id="@+id/spn_destino"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/destino" />
+    </FrameLayout>
+
+    <TextView
+        style="@style/Texto.Etiqueta"
+        android:text="@string/peso"
+        android:labelFor="@id/inp_peso" />
+
+    <EditText
+        android:id="@+id/inp_peso"
+        style="@style/Campo"
+        android:hint="@string/pista_peso"
+        android:inputType="numberDecimal"
+        android:maxLength="5"
+        android:importantForAutofill="no" />
+
+    <TextView
+        android:id="@+id/err_peso"
+        style="@style/Texto.Error" />
+</LinearLayout>

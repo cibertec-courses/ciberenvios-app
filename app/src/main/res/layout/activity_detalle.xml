@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/barra"
+        layout="@layout/barra" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/bloque_mapa"
+                android:layout_width="match_parent"
+                android:layout_height="250dp">
+
+                <WebView
+                    android:id="@+id/web_mapa"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/mapa_de_la_ruta" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:id="@+id/lbl_estado"
+                    style="@style/Texto.Titulo" />
+
+                <TextView
+                    android:id="@+id/lbl_llegada"
+                    style="@style/Texto"
+                    android:layout_marginTop="2dp"
+                    android:textColor="@color/texto_suave" />
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/barra_avance"
+                    style="@style/Avance"
+                    android:layout_marginVertical="18dp" />
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:text="@string/codigo" />
+
+                    <TextView
+                        android:id="@+id/lbl_codigo"
+                        style="@style/FilaValor" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:text="@string/ubicacion_actual" />
+
+                    <TextView
+                        android:id="@+id/lbl_ubicacion"
+                        style="@style/FilaValor" />
+                </LinearLayout>
+
+                <TextView
+                    style="@style/Texto.Subtitulo"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginBottom="6dp"
+                    android:text="@string/historial" />
+
+                <LinearLayout
+                    android:id="@+id/bloque_historial"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <TextView
+                    style="@style/Texto.Subtitulo"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginBottom="6dp"
+                    android:text="@string/datos_del_envio" />
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:text="@string/destinatario" />
+
+                    <TextView
+                        android:id="@+id/lbl_destinatario"
+                        style="@style/FilaValor" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:text="@string/dni" />
+
+                    <TextView
+                        android:id="@+id/lbl_dni"
+                        style="@style/FilaValor" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:text="@string/celular" />
+
+                    <TextView
+                        android:id="@+id/lbl_celular"
+                        style="@style/FilaValor" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:text="@string/destino" />
+
+                    <TextView
+                        android:id="@+id/lbl_destino"
+                        style="@style/FilaValor" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:text="@string/entrega" />
+
+                    <TextView
+                        android:id="@+id/lbl_entrega"
+                        style="@style/FilaValor" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:text="@string/peso_corto" />
+
+                    <TextView
+                        android:id="@+id/lbl_peso"
+                        style="@style/FilaValor" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:text="@string/servicio" />
+
+                    <TextView
+                        android:id="@+id/lbl_servicio"
+                        style="@style/FilaValor" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:text="@string/pago" />
+
+                    <TextView
+                        android:id="@+id/lbl_pago"
+                        style="@style/FilaValor" />
+                </LinearLayout>
+
+                <View
+                    style="@style/Linea"
+                    android:layout_marginVertical="8dp" />
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:layout_gravity="center_vertical"
+                        android:text="@string/total" />
+
+                    <TextView
+                        android:id="@+id/lbl_monto"
+                        style="@style/FilaValor"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/err_anular"
+                    style="@style/Texto.Error"
+                    android:gravity="center" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_anular"
+                    style="@style/Boton.Gris"
+                    android:layout_marginTop="20dp"
+                    android:text="@string/anular_envio"
+                    android:textColor="@color/rojo" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

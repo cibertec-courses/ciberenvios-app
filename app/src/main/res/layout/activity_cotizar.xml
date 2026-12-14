@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/barra"
+        layout="@layout/barra" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <include
+                android:id="@+id/ruta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                layout="@layout/formulario_ruta" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_cotizar"
+                style="@style/Boton"
+                android:layout_marginTop="24dp"
+                android:text="@string/cotizar" />
+
+            <LinearLayout
+                android:id="@+id/bloque_resultado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/lbl_ruta"
+                    style="@style/Texto.Subtitulo" />
+
+                <include
+                    android:id="@+id/opc_estandar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    layout="@layout/opcion" />
+
+                <include
+                    android:id="@+id/opc_expres"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    layout="@layout/opcion" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_continuar"
+                    style="@style/Boton.Gris"
+                    android:layout_marginTop="20dp"
+                    android:text="@string/registrar_este_envio" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

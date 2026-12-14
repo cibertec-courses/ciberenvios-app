@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/lbl_iniciales"
+            style="@style/Texto"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/fondo_circulo"
+            android:gravity="center"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/lbl_perfil_nombre"
+            style="@style/Texto.Titulo"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="20dp" />
+
+        <View style="@style/Linea" />
+
+        <LinearLayout
+            style="@style/Fila"
+            android:layout_marginTop="8dp">
+
+            <TextView
+                style="@style/FilaNombre"
+                android:text="@string/usuario" />
+
+            <TextView
+                android:id="@+id/lbl_perfil_usuario"
+                style="@style/FilaValor" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Fila">
+
+            <TextView
+                style="@style/FilaNombre"
+                android:text="@string/correo" />
+
+            <TextView
+                android:id="@+id/lbl_perfil_correo"
+                style="@style/FilaValor" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/Fila"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                style="@style/FilaNombre"
+                android:text="@string/celular" />
+
+            <TextView
+                android:id="@+id/lbl_perfil_celular"
+                style="@style/FilaValor" />
+        </LinearLayout>
+
+        <View style="@style/Linea" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swt_notificaciones"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="@string/notificaciones"
+            android:textSize="16sp" />
+
+        <View style="@style/Linea" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_cerrar_sesion"
+            style="@style/Boton.Gris"
+            android:layout_marginTop="28dp"
+            android:text="@string/cerrar_sesion" />
+    </LinearLayout>
+</ScrollView>

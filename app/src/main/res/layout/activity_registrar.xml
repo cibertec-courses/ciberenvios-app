@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/barra"
+        layout="@layout/barra" />
+
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/barra_pasos"
+        style="@style/Avance"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="4dp"
+        android:max="3" />
+
+    <TextView
+        android:id="@+id/lbl_paso"
+        style="@style/Texto.Suave"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="10dp" />
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ViewFlipper
+            android:id="@+id/pasos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Texto.Titulo"
+                    android:text="@string/paquete"
+                    android:textSize="26sp" />
+
+                <include
+                    android:id="@+id/ruta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    layout="@layout/formulario_ruta" />
+
+                <TextView
+                    style="@style/Texto.Etiqueta"
+                    android:text="@string/servicio" />
+
+                <include
+                    android:id="@+id/opc_estandar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    layout="@layout/opcion" />
+
+                <include
+                    android:id="@+id/opc_expres"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    layout="@layout/opcion" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Texto.Titulo"
+                    android:text="@string/destinatario"
+                    android:textSize="26sp" />
+
+                <TextView
+                    style="@style/Texto.Etiqueta"
+                    android:text="@string/nombre_completo"
+                    android:labelFor="@id/inp_destinatario" />
+
+                <EditText
+                    android:id="@+id/inp_destinatario"
+                    style="@style/Campo"
+                    android:inputType="textPersonName|textCapWords"
+                    android:importantForAutofill="no" />
+
+                <TextView
+                    android:id="@+id/err_destinatario"
+                    style="@style/Texto.Error" />
+
+                <TextView
+                    style="@style/Texto.Etiqueta"
+                    android:text="@string/dni"
+                    android:labelFor="@id/inp_dni" />
+
+                <EditText
+                    android:id="@+id/inp_dni"
+                    style="@style/Campo"
+                    android:hint="@string/pista_dni"
+                    android:inputType="number"
+                    android:maxLength="8"
+                    android:importantForAutofill="no" />
+
+                <TextView
+                    android:id="@+id/err_dni"
+                    style="@style/Texto.Error" />
+
+                <TextView
+                    style="@style/Texto.Etiqueta"
+                    android:text="@string/celular"
+                    android:labelFor="@id/inp_celular" />
+
+                <EditText
+                    android:id="@+id/inp_celular"
+                    style="@style/Campo"
+                    android:hint="@string/pista_celular"
+                    android:inputType="phone"
+                    android:maxLength="9"
+                    android:importantForAutofill="no" />
+
+                <TextView
+                    android:id="@+id/err_celular"
+                    style="@style/Texto.Error" />
+
+                <TextView
+                    style="@style/Texto.Etiqueta"
+                    android:text="@string/entrega" />
+
+                <include
+                    android:id="@+id/opc_agencia"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    layout="@layout/opcion" />
+
+                <include
+                    android:id="@+id/opc_domicilio"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    layout="@layout/opcion" />
+
+                <LinearLayout
+                    android:id="@+id/bloque_direccion"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/Texto.Etiqueta"
+                        android:text="@string/direccion"
+                        android:labelFor="@id/inp_direccion" />
+
+                    <EditText
+                        android:id="@+id/inp_direccion"
+                        style="@style/Campo"
+                        android:hint="@string/pista_direccion"
+                        android:inputType="textPostalAddress|textCapWords"
+                        android:importantForAutofill="no" />
+
+                    <TextView
+                        android:id="@+id/err_direccion"
+                        style="@style/Texto.Error" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Texto.Titulo"
+                    android:text="@string/pago"
+                    android:textSize="26sp" />
+
+                <TextView
+                    android:id="@+id/lbl_resumen_ruta"
+                    style="@style/Texto.Suave"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="12dp"
+                    android:textSize="16sp" />
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:text="@string/tarifa" />
+
+                    <TextView
+                        android:id="@+id/lbl_resumen_tarifa"
+                        style="@style/FilaValor" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:text="@string/servicio" />
+
+                    <TextView
+                        android:id="@+id/lbl_resumen_servicio"
+                        style="@style/FilaValor" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:text="@string/entrega" />
+
+                    <TextView
+                        android:id="@+id/lbl_resumen_entrega"
+                        style="@style/FilaValor" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/fila_descuento"
+                    style="@style/Fila"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:text="@string/descuento" />
+
+                    <TextView
+                        android:id="@+id/lbl_resumen_descuento"
+                        style="@style/FilaValor" />
+                </LinearLayout>
+
+                <View
+                    style="@style/Linea"
+                    android:layout_marginVertical="8dp" />
+
+                <LinearLayout style="@style/Fila">
+
+                    <TextView
+                        style="@style/FilaNombre"
+                        android:layout_gravity="center_vertical"
+                        android:text="@string/total" />
+
+                    <TextView
+                        android:id="@+id/lbl_resumen_total"
+                        style="@style/FilaValor"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    style="@style/Texto.Etiqueta"
+                    android:text="@string/cupon"
+                    android:labelFor="@id/inp_cupon" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:baselineAligned="false">
+
+                    <EditText
+                        android:id="@+id/inp_cupon"
+                        style="@style/Campo"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:hint="@string/pista_cupon"
+                        android:importantForAutofill="no"
+                        android:inputType="textCapCharacters|textNoSuggestions" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_aplicar"
+                        style="@style/Boton.Gris"
+                        android:layout_width="wrap_content"
+                        android:layout_height="54dp"
+                        android:layout_marginStart="8dp"
+                        android:text="@string/aplicar" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/err_cupon"
+                    style="@style/Texto.Error" />
+
+                <TextView
+                    android:id="@+id/lbl_cupon_aplicado"
+                    style="@style/Texto"
+                    android:layout_marginTop="6dp"
+                    android:text="@string/cupon_aplicado"
+                    android:textColor="@color/verde"
+                    android:textSize="14sp"
+                    android:visibility="gone" />
+
+                <TextView
+                    style="@style/Texto.Etiqueta"
+                    android:text="@string/metodo_de_pago" />
+
+                <include
+                    android:id="@+id/opc_yape"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    layout="@layout/opcion" />
+
+                <include
+                    android:id="@+id/opc_tarjeta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    layout="@layout/opcion" />
+
+                <include
+                    android:id="@+id/opc_efectivo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    layout="@layout/opcion" />
+
+                <TextView
+                    android:id="@+id/err_pago"
+                    style="@style/Texto.Error" />
+            </LinearLayout>
+        </ViewFlipper>
+    </ScrollView>
+
+    <View style="@style/Linea" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_continuar"
+        style="@style/Boton"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginVertical="12dp"
+        android:text="@string/continuar" />
+</LinearLayout>

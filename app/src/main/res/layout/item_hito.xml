@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/item_hito"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingVertical="9dp">
+
+    <View
+        android:id="@+id/punto_hito"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/punto_hito" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginHorizontal="14dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/lbl_hito_estado"
+            style="@style/Texto.Fuerte"
+            android:textColor="@color/texto_hito" />
+
+        <TextView
+            android:id="@+id/lbl_hito_lugar"
+            style="@style/Texto.Suave" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/lbl_hito_fecha"
+        style="@style/Texto.Suave"
+        android:layout_width="wrap_content" />
+</LinearLayout>
