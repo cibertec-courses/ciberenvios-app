@@ -58,12 +58,18 @@
         </com.google.android.material.chip.ChipGroup>
     </HorizontalScrollView>
 
-    <WebView
-        android:id="@+id/web_mapa"
+    <FrameLayout
+        android:id="@+id/bloque_mapa"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1"
-        android:contentDescription="@string/mapa_de_agencias" />
+        android:layout_weight="1">
+
+        <WebView
+            android:id="@+id/web_mapa"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/mapa_de_agencias" />
+    </FrameLayout>
 
     <ScrollView
         android:layout_width="match_parent"

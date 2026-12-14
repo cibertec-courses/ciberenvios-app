@@ -61,7 +61,10 @@ class RegistrarActivity : AppCompatActivity() {
         )
         entrega = Selector(
             mapOf(Entrega.AGENCIA to vista.opcAgencia, Entrega.DOMICILIO to vista.opcDomicilio)
-        ) { vista.bloqueDireccion.isVisible = it == Entrega.DOMICILIO }
+        ) {
+            vista.bloqueDireccion.isVisible = it == Entrega.DOMICILIO
+            if (it == Entrega.DOMICILIO) bajarAlFinal()
+        }
         entrega.elegir(Entrega.AGENCIA)
 
         vista.opcYape.mostrar(R.drawable.ic_smartphone, Pago.YAPE.nombre)
@@ -91,6 +94,10 @@ class RegistrarActivity : AppCompatActivity() {
         vista.barraPasos.progress = paso + 1
         vista.btnContinuar.setText(R.string.continuar)
         if (paso == PAGO) mostrarResumen()
+    }
+
+    private fun bajarAlFinal() {
+        vista.scroll.post { vista.scroll.fullScroll(View.FOCUS_DOWN) }
     }
 
     private fun continuar() {
@@ -143,7 +150,7 @@ class RegistrarActivity : AppCompatActivity() {
         val metodo = pago.elegido
         if (metodo == null) {
             vista.errPago.mostrarError(R.string.error_pago)
-            vista.scroll.post { vista.scroll.fullScroll(View.FOCUS_DOWN) }
+            bajarAlFinal()
             return
         }
 

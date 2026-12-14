@@ -85,9 +85,9 @@ Por ejemplo, 3.5 kg a Arequipa por exprés y a domicilio sale S/ 37.50. Con el c
 | Registrar, paso 2 | `inp_destinatario` `inp_dni` `inp_celular` `opc_agencia` `opc_domicilio` `inp_direccion` `err_destinatario` `err_dni` `err_celular` `err_direccion` |
 | Registrar, paso 3 | `lbl_resumen_tarifa` `lbl_resumen_servicio` `lbl_resumen_entrega` `lbl_resumen_descuento` `lbl_resumen_total` `inp_cupon` `btn_aplicar` `lbl_cupon_aplicado` `err_cupon` `opc_yape` `opc_tarjeta` `opc_efectivo` `err_pago` |
 | Constancia | `lbl_envio_registrado` `img_qr` `lbl_codigo` `lbl_destinatario` `lbl_destino` `lbl_llegada` `lbl_monto` `btn_ver_envio` `btn_ir_inicio` |
-| Detalle | `lbl_estado` `lbl_llegada` `lbl_codigo` `lbl_ubicacion` `lbl_destinatario` `lbl_dni` `lbl_celular` `lbl_destino` `lbl_entrega` `lbl_peso` `lbl_servicio` `lbl_pago` `lbl_monto` `btn_anular` `err_anular` `web_mapa` |
+| Detalle | `lbl_estado` `lbl_llegada` `lbl_codigo` `lbl_ubicacion` `lbl_destinatario` `lbl_dni` `lbl_celular` `lbl_destino` `lbl_entrega` `lbl_peso` `lbl_servicio` `lbl_pago` `lbl_monto` `btn_anular` `err_anular` `bloque_mapa` |
 | Historial del detalle | `item_hito` `lbl_hito_estado` `lbl_hito_lugar` `lbl_hito_fecha` |
-| Agencias | `chip_lima` `chip_arequipa` `chip_cusco` `chip_iquitos` `web_mapa` `item_agencia` `lbl_agencia_nombre` `lbl_agencia_direccion` `lbl_agencia_horario` |
+| Agencias | `chip_lima` `chip_arequipa` `chip_cusco` `chip_iquitos` `bloque_mapa` `item_agencia` `lbl_agencia_nombre` `lbl_agencia_direccion` `lbl_agencia_horario` |
 | Perfil | `lbl_perfil_nombre` `lbl_perfil_usuario` `lbl_perfil_correo` `lbl_perfil_celular` `swt_notificaciones` `btn_cerrar_sesion` |
 
 `spn_destino` abre la lista de ciudades. Cada ciudad tiene el id `lbl_spinner_opcion`, y la elegida se lee en `lbl_spinner_seleccion`.
@@ -97,6 +97,8 @@ Dentro de cada `opc_` están `lbl_opcion_titulo`, `lbl_opcion_detalle` y `lbl_op
 En los diálogos, Aceptar es `android:id/button1` y Cancelar `android:id/button2`.
 
 El mapa es un WebView con Leaflet y OpenStreetMap, así que necesita internet. Lo demás funciona sin conexión.
+
+Para comprobar que el mapa está en pantalla se usa `bloque_mapa`. Para leer lo que tiene adentro hay que pasar al contexto `WEBVIEW_edu.pe.cibertec.ciberenvios`, y Appium necesita un chromedriver de la misma versión que el WebView del teléfono.
 
 ## Licencias
 

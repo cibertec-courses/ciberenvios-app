@@ -10,7 +10,8 @@
 
     <ScrollView
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="0dp"
+        android:layout_weight="1">
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -195,19 +196,23 @@
                         android:textSize="20sp"
                         android:textStyle="bold" />
                 </LinearLayout>
-
-                <TextView
-                    android:id="@+id/err_anular"
-                    style="@style/Texto.Error"
-                    android:gravity="center" />
-
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btn_anular"
-                    style="@style/Boton.Gris"
-                    android:layout_marginTop="20dp"
-                    android:text="@string/anular_envio"
-                    android:textColor="@color/rojo" />
             </LinearLayout>
         </LinearLayout>
     </ScrollView>
+
+    <View style="@style/Linea" />
+
+    <TextView
+        android:id="@+id/err_anular"
+        style="@style/Texto.Error"
+        android:layout_marginTop="12dp"
+        android:gravity="center" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_anular"
+        style="@style/Boton.Gris"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginVertical="12dp"
+        android:text="@string/anular_envio"
+        android:textColor="@color/rojo" />
 </LinearLayout>
